@@ -36,7 +36,9 @@ The firmware tests all of the components are working correctly. First it will ru
 - **Row 3:** Trigger input, shows 'on' when trigger is sent a trigger voltage, and 'off' otherwise
 - **Row 4:** Shows the value of each of the CV inputs. From -5V/+5V, shown as a value from 0 to 100
 
-You can now press the buttons, turn and press the encoders, and feed the module trigger input and CV. The module also passes through audio from the input to both outputs, A + B. You can give it an audio signal at the input and test the audio is coming out of A + B (at equals levels), you can use a speaker, or if you have one, an oscilloscope. You should make test the follow:
+You can now press the buttons, turn and press the encoders, and feed the module trigger input and CV. The module also passes through audio from the input to both outputs, A + B. You can give it an audio signal at the input and test the audio is coming out of A + B (at equals levels), you can use a speaker, or if you have one, an oscilloscope. NOTE: GLOOP has a stereo audio input (the green socket). Although GLOOP input is mono, the hardware support stereo to support alternate firmware. To test output channels A + B you should supply a stereo signal to the input (with a stereo 3.5mm cable).
+
+You should test the follow:
 - each button shows 'd' when pressed (or 'p' for encoders)
 - each encoder correctly registers left and right rotation
 - each pot shows the full range from 0..99
