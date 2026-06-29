@@ -6,7 +6,7 @@ Features:
 - Tilt - Tilt EQ per play head that can be CV controlled
 - Master Wet/Dry mix on all effects that can be CV controlled
 - Pitch modulation via CV can now affect all 10 octaves
-- Preset data which is saved on going in and out of menus now stores per Play Head data, so these are maintained between power cycles
+- Persistent data which is saved on going in and out of menus now stores per Play Head data, so these are maintained between power cycles, this includes loop size/position speed etc. You easily can clear with a long hold (see below)
 - 2 second hold on white button clears loop, 4 second hold clears Play Head settings to default
 - Added screen reset - hold down menu button for 5 seconds and the screen will resets. A small number of users have reported that the screen can very occasionally flip, so the display is upside down. I've never managed to reproduce this, so am unsure of the cause, but this will hopefully work around the issue until a better fix can be found.
 
