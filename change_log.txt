@@ -2,9 +2,10 @@ Version 1.4.1 (BETA)
 
 Features:
 
-- Quantised Record. New "clk" CV target. When this is set, recording won't start/stop until the next clock signal is received at that input
+- Quantised Record. New "clk" CV target. When this is set, recording won't start/stop until the next clock signal is received at that CV input. Allowing you to get loops that lock into the clock. You can trigger the record by either pressing the red record button, or by triggering the Clock input using a trigger input from another module or foot pedal.
 - Recording can now be triggered in the menus (Clear cannot, as that button is a shortcut back to the main screen)
-- Various fixes to improve latency when pressing record
+- Various fixes to reduce latency when pressing record
+
 
 Version 1.4
 
